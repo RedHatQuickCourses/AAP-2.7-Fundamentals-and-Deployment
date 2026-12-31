@@ -1,5 +1,5 @@
 {
-  "totalSeconds": 1389,
+  "totalSeconds": 1390,
   "pageCount": 18,
   "pages": [
     {
@@ -70,7 +70,7 @@
     {
       "module": "chapter2",
       "page": "section2.adoc",
-      "seconds": 38
+      "seconds": 39
     },
     {
       "module": "chapter2",
