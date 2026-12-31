@@ -133,6 +133,12 @@ Click this link to learn how to use https://www.geeksforgeeks.org/basic-vim-comm
 ----
 ansible-playbook -i inventory-growth ansible.containerized_installer.install
 ----
++
+[NOTE]
+====
+Since we are doing the latest installation, you might face some issue that were not faced when the lab was created. Please check the KCS solution related to the Containerized installation.
+====
+
 
 . Simply go to the RHDP login page from the lab deployment and access the AAP web interface. 
 
